@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-yy0RszHOoOAFgpnaEwz+8ZkOeoUeFl8MitBuH8joX6Y='; style-src 'sha256-OxTDSrJUyIwCUdT4drnYBQ/M2QBnxMUz4uj6jdkbWo0='; connect-src https:; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pvUbwNNUGSCQ9eLDHM/AnLYrZ0JyY8/xr8ameNHvOsU='; style-src 'sha256-OxTDSrJUyIwCUdT4drnYBQ/M2QBnxMUz4uj6jdkbWo0='; connect-src https:; img-src data:; base-uri 'none'; form-action 'none'">
 <title>DZMM</title>
 <style>html,body{margin:0;height:100%}
 body{display:flex;align-items:center;justify-content:center;background:#fff;color:#555;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
@@ -31,7 +31,7 @@ a{color:#FF7295;text-decoration:none}
 <p id="wait">请稍候</p>
 <p id="note">不同入口可能进入不同线路，请妥善保存登录信息。</p>
 <div id="cols">
-<section class="col"><h2>国内入口</h2><p class="cn">这些入口可能随时更换，打不开时请回发布页查看最新地址。</p><ul><li><a href="https://www.lumivale.xyz/" rel="noopener">www.lumivale.xyz</a></li><li><a href="https://www.moonlitquay.com/" rel="noopener">www.moonlitquay.com</a></li><li><a href="https://www.starlitnook.com/" rel="noopener">www.starlitnook.com</a></li></ul></section>
+<section class="col"><h2>国内入口</h2><p class="cn">这些入口可能随时更换，打不开时请回发布页查看最新地址。</p><ul><li><a href="https://www.moonlitquay.com/" rel="noopener">www.moonlitquay.com</a></li><li><a href="https://www.starlitnook.com/" rel="noopener">www.starlitnook.com</a></li></ul></section>
 <section class="col"><h2>长期地址（海外访问）</h2><p class="cn">这几个是长期稳定地址，在海外可以直接访问。</p><ul><li><a href="https://www.dzmm.ai/" rel="noopener">www.dzmm.ai</a></li><li><a href="https://www.dzmm.io/" rel="noopener">www.dzmm.io</a></li><li><a href="https://www.laopo.ai/" rel="noopener">www.laopo.ai</a></li><li><a href="https://www.saibolaopo.com/" rel="noopener">www.saibolaopo.com</a></li></ul></section>
 </div>
 <p id="fail" hidden><a id="retry" href="">重试</a> · <a href="https://dzmm-home.github.io/dzmm-addr/" rel="noopener">发布页</a> · <a href="https://dzmm.pages.dev/" rel="noopener">备用发布页</a></p>
@@ -39,7 +39,7 @@ a{color:#FF7295;text-decoration:none}
 </main>
 <script>(function () {
   // 候选主站：构建时从 src/sites.txt（dzmm-addr 的 sites.txt 副本）写入，排除跳转域名自己；打开时不请求任何外部名单
-  var HOSTS = ["dzmm.ai", "dzmm.io", "laopo.ai", "lumivale.xyz", "moonlitquay.com", "saibolaopo.com", "starlitnook.com"];
+  var HOSTS = ["dzmm.ai", "dzmm.io", "laopo.ai", "moonlitquay.com", "saibolaopo.com", "starlitnook.com"];
   var KEY = "dzmm_go_host";        // 上次跳去的主站，存在本页的 localStorage 和 cookie
   var TRIES = 3;                   // 每个域名测 3 次
   var NEED = 2;                    // 3 次里至少 2 次通才算可用
