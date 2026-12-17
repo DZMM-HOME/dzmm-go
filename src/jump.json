@@ -1,4 +1,15 @@
 {
   "note": "本仓自己的跳转域名（含已停用的），构建时从 sites.txt 里排除，免得跳回自己（工单 studio#10089、#11007）",
-  "jump_domains": ["gaoloverai.com", "moonwharf.com", "qazedcx.xyz"]
+  "jump_domains": [
+    "gaoloverai.com",
+    "moonwharf.com",
+    "qazedcx.xyz"
+  ],
+  "long_term_note": "长期地址（海外访问）：跳转页第二栏固定列这几个，第一栏列 sites.txt 里除它们和跳转域名以外的入口（工单 studio#35473）",
+  "long_term_domains": [
+    "dzmm.ai",
+    "dzmm.io",
+    "laopo.ai",
+    "saibolaopo.com"
+  ]
 }

@@ -6,4 +6,11 @@ p{margin:0}
 #note{margin-top:4px;font-size:12px;color:#999}
 #fail{margin-top:8px;font-size:14px}
 a{color:#FF7295;text-decoration:none}
+#cols{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px;text-align:left}
+.col{flex:1 1 220px;max-width:280px;border:1px solid #eee;border-radius:12px;padding:12px 14px}
+.col h2{margin:0 0 4px;font-size:14px;color:#333}
+.col .cn{font-size:12px;color:#999}
+.col ul{margin:8px 0 0;padding:0;list-style:none;font-size:14px}
+.col li{margin:4px 0;word-break:break-all}
+@media (prefers-color-scheme:dark){.col{border-color:#333}.col h2{color:#ddd}}
 @media (prefers-color-scheme:dark){body{background:#111;color:#bbb}}
